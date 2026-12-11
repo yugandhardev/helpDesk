@@ -1,0 +1,16 @@
+<h1 class="mb-4 text-2xl font-semibold text-slate-900">System status</h1>
+<mat-card appearance="outlined" class="status-card max-w-xl" *ngIf="status$ | async as status">
+  <mat-card-content>
+    <p role="status">{{ status }}</p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button
+      mat-button
+      type="button"
+      (click)="refresh()"
+      [disabled]="status === 'Checking API health…'"
+    >
+      Check again
+    </button>
+  </mat-card-actions>
+</mat-card>

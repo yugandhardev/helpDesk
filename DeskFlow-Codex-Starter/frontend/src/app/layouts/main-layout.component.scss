@@ -1,0 +1,35 @@
+mat-sidenav-container.workspace {
+  background: #f8fafc;
+}
+
+mat-sidenav {
+  border-radius: 0;
+  width: 248px;
+  background: #0f172a;
+  color: white;
+}
+
+nav a {
+  width: 100%;
+  justify-content: flex-start;
+  border-radius: 8px;
+  color: white;
+
+  &.active {
+    background: #2563eb;
+  }
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 1rem;
+  padding: 0.75rem;
+  background: white;
+  transform: translateY(-110%);
+
+  &:focus {
+    transform: translateY(0);
+  }
+}

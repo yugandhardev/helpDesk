@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.angular/
+.cache/
+package-lock.json
+uploads/
+logs/
+playwright-report/
+test-results/

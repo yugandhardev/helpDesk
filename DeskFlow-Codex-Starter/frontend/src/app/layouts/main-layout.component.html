@@ -1,0 +1,41 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
+<mat-sidenav-container class="workspace min-h-screen">
+  <mat-sidenav
+    #navigation
+    id="main-navigation"
+    [mode]="(mobile$ | async) ? 'over' : 'side'"
+    [opened]="(mobile$ | async) === false"
+    (openedChange)="navigationOpen = $event"
+  >
+    <div class="px-5 py-4 text-xl font-semibold">DeskFlow</div>
+    <nav aria-label="Main navigation" class="px-3">
+      <a
+        mat-button
+        routerLink="/status"
+        routerLinkActive="active"
+        ariaCurrentWhenActive="page"
+        (click)="navigation.mode === 'over' && navigation.close()"
+        >System status</a
+      >
+    </nav>
+  </mat-sidenav>
+  <mat-sidenav-content>
+    <header
+      class="flex h-16 items-center gap-3 border-0 border-b border-solid border-slate-200 bg-white px-4"
+    >
+      <button
+        mat-button
+        type="button"
+        aria-controls="main-navigation"
+        [attr.aria-expanded]="navigationOpen"
+        (click)="navigation.toggle()"
+      >
+        Menu
+      </button>
+      <span class="font-semibold">DeskFlow</span>
+    </header>
+    <main id="main-content" tabindex="-1" class="p-4 md:p-6">
+      <router-outlet></router-outlet>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

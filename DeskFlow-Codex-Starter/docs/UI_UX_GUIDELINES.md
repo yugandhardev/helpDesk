@@ -1,0 +1,9 @@
+# UI/UX guidelines
+
+Clean enterprise SaaS, light theme, navy navigation and blue primary actions. Inspired by Freshservice, Zendesk and Linear, not a copy. Use Angular Material controls, Tailwind utilities for spacing/layout/responsiveness, SCSS for custom styles/theming. No Bootstrap or competing UI libraries. Prevent Preflight conflicts; avoid private Material selectors, excessive important, gradients and shadows. Reuse components only when meaningful repetition exists.
+
+All screens must have clear heading, primary action, consistent navigation, keyboard access, visible focus, accessible labels, validation next to fields, non-color-only status, contrast and responsive behavior. Use skeletons for first load, preserve existing data on refresh, show retry for failures, useful empty states and pending-action disabled states. Confirm destructive changes, show dependency preview, never silently overwrite conflicts. Avoid layout shifts and uncontrolled overflow. Mobile drawer, compact cards or accessible horizontal table scrolling, stacked forms, full-width dialogs where needed. Screen reader announcements for updates where useful; do not announce every timer tick.
+
+Permission-driven UI and server-provided action eligibility; hide or disable as appropriate with reason. Never send forbidden data to browser. Design mockups contain illustrative content and are subordinate to requirements. No Microsoft login, remember me or MFA. No unrestricted assignment/priority controls for requesters. Attachment limit 10 MB per file. Page size 20 default. No fake KPI or SLA data in production. Unimplemented menu/actions hidden until feature exists.
+
+Before coding inspect reference and specification, after coding compare browser screenshots at desktop/tablet/mobile when available, verify interaction and accessibility, report differences. Create remaining references per release rather than blocking foundation. Use fictional sample data only.

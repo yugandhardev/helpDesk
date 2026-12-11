@@ -1,0 +1,26 @@
+{
+  "name": "deskflow",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "format": "prettier --write package.json .prettierrc.json eslint.config.mjs README.md docs/DEV_GUIDE.md docs/PROGRESS.md docs/RELEASE_PLAN.md frontend backend",
+    "format:check": "prettier --check package.json .prettierrc.json eslint.config.mjs README.md docs/DEV_GUIDE.md docs/PROGRESS.md docs/RELEASE_PLAN.md frontend backend",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "prettier": "3.5.3",
+    "prettier-plugin-tailwindcss": "0.6.14",
+    "eslint": "9.39.1",
+    "eslint-config-prettier": "10.1.8",
+    "typescript-eslint": "8.46.4",
+    "angular-eslint": "18.4.3",
+    "typescript": "5.5.4",
+    "@eslint/js": "9.39.1"
+  }
+}
